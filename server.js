@@ -28,8 +28,8 @@ app.post("/login", (req, res) => {
     const { username, password } = req.body;
 
     if (
-        username === "admin" &&
-        password === "1234"
+        username === "shubham" &&
+        password === "shubham123"
     ) {
 
         const token = jwt.sign(
